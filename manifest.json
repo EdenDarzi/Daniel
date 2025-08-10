@@ -1,0 +1,50 @@
+{
+    "name": "Medical TLV - מרפאת שיניים יוקרתית",
+    "short_name": "Medical TLV",
+    "description": "מרפאת שיניים יוקרתית עם שירותי איכות מעולה ובטכנולוגיה מתקדמת",
+    "start_url": "https://medicaltlv.com/",
+    "scope": "https://medicaltlv.com/",
+    "display": "standalone",
+    "background_color": "#1a1a1a",
+    "theme_color": "#6366f1",
+    "orientation": "portrait-primary",
+    "lang": "he",
+    "dir": "rtl",
+    "categories": ["health", "medical", "dental"],
+    "icons": [
+        {
+            "src": "favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "favicon.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        },
+        {
+            "src": "favicon.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "קביעת תור",
+            "short_name": "תור",
+            "description": "קבע תור במרפאה",
+            "url": "/#appointment",
+            "icons": [{ "src": "favicon.svg", "sizes": "192x192" }]
+        },
+        {
+            "name": "צ'אט",
+            "short_name": "צ'אט",
+            "description": "דבר עם הצוות",
+            "url": "/#chat",
+            "icons": [{ "src": "favicon.svg", "sizes": "192x192" }]
+        }
+    ]
+}

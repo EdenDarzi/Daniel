@@ -1,0 +1,1270 @@
+/* Medical TLV Custom Styles */
+
+/* CSS Variables */
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --accent-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    --gold-gradient: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);
+    
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --glass-border: rgba(255, 255, 255, 0.18);
+    --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    
+    --animation-duration: 0.3s;
+    --animation-ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark mode variables */
+.dark {
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Global Styles */
+html, body {
+    direction: rtl;
+    font-family: 'Assistant', sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* RTL Fixes */
+.rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Font Family */
+.font-assistant {
+    font-family: 'Assistant', sans-serif;
+}
+
+/* Glass Morphism */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 16px;
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    transition: all var(--animation-duration) var(--animation-ease);
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.5);
+}
+
+/* Button Styles */
+.btn-primary {
+    background: var(--primary-gradient);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    transition: all var(--animation-duration) var(--animation-ease);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-secondary {
+    background: var(--glass-bg);
+    color: #667eea;
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: 1px solid #667eea;
+    font-weight: 600;
+    transition: all var(--animation-duration) var(--animation-ease);
+    cursor: pointer;
+    backdrop-filter: blur(16px);
+}
+
+.btn-secondary:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    transition: all var(--animation-duration) var(--animation-ease);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.btn-whatsapp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+}
+
+/* Animations */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 30px rgba(102, 126, 234, 0.8);
+    }
+}
+
+.animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Loading Animation */
+.loading-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: white;
+    animation: loadingDots 1.4s ease-in-out infinite both;
+}
+
+.dot:nth-child(1) { animation-delay: -0.32s; }
+.dot:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes loadingDots {
+    0%, 80%, 100% {
+        transform: scale(0);
+        opacity: 0.5;
+    }
+    40% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Navigation */
+.nav-link {
+    position: relative;
+    transition: all var(--animation-duration) var(--animation-ease);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary-gradient);
+    transition: width var(--animation-duration) var(--animation-ease);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Service Cards */
+.service-card {
+    transition: all var(--animation-duration) var(--animation-ease);
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--primary-gradient);
+    opacity: 0;
+    transition: opacity var(--animation-duration) var(--animation-ease);
+    z-index: -1;
+}
+
+.service-card:hover::before {
+    opacity: 0.1;
+}
+
+/* Team Cards */
+.team-card {
+    transition: all var(--animation-duration) var(--animation-ease);
+}
+
+.team-card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* Gallery */
+.gallery-item {
+    transition: all var(--animation-duration) var(--animation-ease);
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+/* Modal Styles */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--animation-duration) var(--animation-ease);
+}
+
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    max-width: 90vw;
+    max-height: 90vh;
+    overflow-y: auto;
+    margin: 20px;
+    padding: 30px;
+    position: relative;
+    transform: scale(0.8) translateY(20px);
+    transition: all var(--animation-duration) var(--animation-ease);
+    border-radius: 20px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.modal.active .modal-content {
+    transform: scale(1) translateY(0);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.modal-close {
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--animation-duration) var(--animation-ease);
+}
+
+.modal-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #333;
+    transform: scale(1.1);
+}
+
+/* Form Styles */
+.form-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    background: white;
+    transition: all var(--animation-duration) var(--animation-ease);
+    font-size: 16px;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.dark .form-input {
+    background: #374151;
+    border-color: #4b5563;
+    color: white;
+}
+
+.dark .form-input:focus {
+    border-color: #667eea;
+}
+
+/* Calendar Styles */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.calendar-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all var(--animation-duration) var(--animation-ease);
+    border: 2px solid transparent;
+}
+
+.calendar-day:hover {
+    background: #f3f4f6;
+    transform: scale(1.1);
+}
+
+.calendar-day.available {
+    background: #e0f2fe;
+    color: #0277bd;
+}
+
+.calendar-day.selected {
+    background: var(--primary-gradient);
+    color: white;
+    transform: scale(1.1);
+}
+
+.calendar-day.disabled {
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+/* Time Slots */
+.time-slot {
+    padding: 8px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all var(--animation-duration) var(--animation-ease);
+}
+
+.time-slot:hover {
+    border-color: #667eea;
+    background: #f0f4ff;
+}
+
+.time-slot.selected {
+    background: var(--primary-gradient);
+    color: white;
+    border-color: transparent;
+}
+
+.time-slot.unavailable {
+    background: #f3f4f6;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+/* Chatbot Styles */
+#chatWindow {
+    border: 1px solid var(--glass-border);
+}
+
+.bot-message {
+    display: flex;
+    margin-bottom: 12px;
+}
+
+.user-message {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 12px;
+}
+
+.bot-message .message-content {
+    background: #f3f4f6;
+    color: #374151;
+    padding: 12px 16px;
+    border-radius: 16px 16px 16px 4px;
+    max-width: 80%;
+}
+
+.user-message .message-content {
+    background: var(--primary-gradient);
+    color: white;
+    padding: 12px 16px;
+    border-radius: 16px 16px 4px 16px;
+    max-width: 80%;
+}
+
+.quick-action {
+    padding: 6px 12px;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all var(--animation-duration) var(--animation-ease);
+}
+
+.quick-action:hover {
+    background: var(--primary-gradient);
+    color: white;
+    border-color: transparent;
+}
+
+/* Scroll to Top */
+.scroll-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all var(--animation-duration) var(--animation-ease);
+    opacity: 0;
+    visibility: hidden;
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-to-top:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Advanced UI Enhancements */
+.vip-offer {
+    animation: vipEntrance 0.6s ease-out;
+    transform: translateX(-100%);
+}
+
+@keyframes vipEntrance {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    50% {
+        transform: translateX(10px);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Quick Calculator Widget */
+#quickCalculator {
+    animation: slideInFromRight 0.4s ease-out;
+    backdrop-filter: blur(10px);
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Floating Action Button */
+#floatingCalcBtn {
+    transform: scale(0);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#floatingCalcBtn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.5);
+}
+
+/* Suggestion Cards */
+.suggestion-card {
+    transition: all 0.2s ease;
+}
+
+.suggestion-card:hover {
+    transform: translateY(-1px);
+    border-color: #6366f1;
+    background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+}
+
+.dark .suggestion-card:hover {
+    background: linear-gradient(135deg, #1e293b, #334155);
+}
+
+/* Insight Cards */
+.insight-card {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.insight-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.insight-card:hover::before {
+    left: 100%;
+}
+
+@keyframes progressStripes {
+    from { background-position: 0 0; }
+    to { background-position: 20px 0; }
+}
+
+/* Countdown Timer */
+#countdown {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    animation: countdownPulse 1s infinite;
+}
+
+@keyframes countdownPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Special Offer Modal */
+.special-offer-modal {
+    animation: specialOfferBounce 0.6s ease-out;
+}
+
+@keyframes specialOfferBounce {
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.1);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+/* Enhanced Button Effects */
+.enhanced-whatsapp-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.enhanced-whatsapp-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transition: width 0.6s, height 0.6s;
+    transform: translate(-50%, -50%);
+}
+
+.enhanced-whatsapp-btn:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* Smart Tooltip */
+.smart-tooltip {
+    position: absolute;
+    background: #1f2937;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 1000;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: all 0.2s;
+    pointer-events: none;
+}
+
+.smart-tooltip.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.smart-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #1f2937 transparent transparent transparent;
+}
+
+/* Engagement Ring */
+.engagement-ring {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    border: 3px solid #f59e0b;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: engagementRing 2s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+@keyframes engagementRing {
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(3);
+        opacity: 0;
+    }
+}
+
+/* Interactive Elements */
+.interactive-element {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.interactive-element:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Loading Shimmer */
+.loading-shimmer {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+.dark .loading-shimmer {
+    background: linear-gradient(90deg, #374151 25%, #4b5563 50%, #374151 75%);
+    background-size: 200% 100%;
+}
+
+/* Container Styles */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .glass-card {
+        border-radius: 12px;
+        padding: 20px;
+        margin: 1rem;
+    }
+    
+    .btn-primary,
+    .btn-secondary,
+    .btn-whatsapp {
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+    
+    .modal-content {
+        max-width: 95vw;
+        margin: 10px;
+        padding: 20px;
+    }
+    
+    #chatWindow {
+        width: 90vw;
+        max-width: 350px;
+        right: 10px;
+    }
+    
+    .calendar-grid {
+        gap: 4px;
+    }
+    
+    .time-slot {
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+    
+    .loading-dots .dot {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .enhanced-whatsapp-btn {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+    
+    .hero-section {
+        min-height: 70vh;
+    }
+}
+
+/* Touch devices */
+@media (hover: none) and (pointer: coarse) {
+    .glass-card:hover {
+        transform: none;
+    }
+    
+    .service-card:hover {
+        transform: none;
+    }
+    
+    .team-card:hover {
+        transform: none;
+    }
+    
+    .gallery-item:hover {
+        transform: none;
+    }
+    
+    .btn-floating:hover {
+        transform: none;
+    }
+}
+
+/* Dark mode specific styles */
+.dark .bot-message .message-content {
+    background: #374151;
+    color: #f9fafb;
+}
+
+.dark .quick-action {
+    background: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+}
+
+.dark .quick-action:hover {
+    background: var(--primary-gradient);
+    color: white;
+}
+
+.dark .calendar-day:hover {
+    background: #374151;
+}
+
+.dark .calendar-day.available {
+    background: #1e3a8a;
+    color: #93c5fd;
+}
+
+.dark .time-slot {
+    border-color: #4b5563;
+    background: #374151;
+    color: #f9fafb;
+}
+
+.dark .time-slot:hover {
+    border-color: #667eea;
+    background: #4338ca;
+}
+
+.dark .time-slot.unavailable {
+    opacity: 0.9;
+}
+
+.dark .quick-payment-btn {
+    background-color: #374151;
+    color: #d1d5db;
+}
+
+.dark .quick-payment-btn:hover {
+    background-color: #4b5563;
+}
+
+.dark .quick-payment-btn.selected {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Performance optimizations */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    .glass-card {
+        background: rgba(255, 255, 255, 0.9);
+        border: 2px solid #000;
+    }
+    
+    .dark .glass-card {
+        background: rgba(0, 0, 0, 0.9);
+        border: 2px solid #fff;
+    }
+}
+
+/* Print styles */
+@media print {
+    .modal,
+    #chatbot,
+    .floating-actions,
+    #adminPanelBtn {
+        display: none !important;
+    }
+    
+    .glass-card {
+        background: white;
+        border: 1px solid #ccc;
+        box-shadow: none;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-gradient);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5a67d8;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #4b5563, #1f2937);
+    opacity: 0.9;
+}
+
+/* Language selector */
+#langMenu {
+    min-width: 150px;
+    z-index: 1000;
+}
+
+#langMenu.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lang-option {
+    padding: 8px 16px;
+    transition: all var(--animation-duration) var(--animation-ease);
+    border-radius: 4px;
+    margin: 4px;
+}
+
+/* Admin panel styles */
+.admin-panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--animation-duration) var(--animation-ease);
+}
+
+.admin-panel.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.admin-content {
+    background: white;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+/* Payment calculator styles */
+#paymentsRange {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 8px;
+    border-radius: 4px;
+    background: #e5e7eb;
+    outline: none;
+}
+
+#paymentsRange::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--primary-gradient);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+#paymentsRange::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--primary-gradient);
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Enhanced Payment Calculator Styles */
+#paymentsRange {
+    background: linear-gradient(90deg, #3B82F6, #8B5CF6, #EC4899);
+    border-radius: 8px;
+    height: 8px;
+    outline: none;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+#paymentsRange:hover {
+    opacity: 1;
+}
+
+#paymentsRange::-webkit-slider-thumb {
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #3B82F6, #8B5CF6);
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 3px solid white;
+    transition: all 0.3s;
+}
+
+#paymentsRange::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+#paymentsRange::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #3B82F6, #8B5CF6);
+    cursor: pointer;
+    border: 3px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s;
+}
+
+#paymentsRange::-moz-range-thumb:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Quick Payment Buttons */
+.quick-payment-btn {
+    background-color: #e5e7eb;
+    color: #374151;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.quick-payment-btn:hover {
+    background-color: #d1d5db;
+    transform: scale(1.05);
+}
+
+.quick-payment-btn:active {
+    transform: scale(0.95);
+}
+
+.quick-payment-btn.selected {
+    background-color: #3b82f6;
+    color: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Payment Animation */
+.payment-animation {
+    animation: paymentPulse 2s infinite;
+}
+
+@keyframes paymentPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+}
+
+/* Count Up Animation */
+.count-up {
+    animation: countUp 0.5s ease-out;
+}
+
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Enhanced WhatsApp Button */
+.enhanced-whatsapp-btn {
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    color: white;
+    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    animation: whatsappGlow 2s infinite alternate;
+}
+
+@keyframes whatsappGlow {
+    0% { box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3); }
+    100% { box-shadow: 0 8px 25px rgba(34, 197, 94, 0.5); }
+}
+
+.enhanced-whatsapp-btn:hover {
+    background: linear-gradient(45deg, #22C55E, #16A34A, #15803D);
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Consultation Popup */
+.consultation-popup {
+    animation: slideInRight 0.5s ease-out;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Enhanced Progress Bar */
+.progress-bar-enhanced {
+    background-size: 200% 100%;
+    animation: progressShimmer 2s infinite;
+}
+
+@keyframes progressShimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Payment Results Cards */
+.payment-results-card {
+    transition: all 0.3s ease;
+}
+
+.payment-results-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Special Offer Banner */
+.special-offer-banner {
+    animation: offerPulse 1.5s infinite;
+}
+
+@keyframes offerPulse {
+    0%, 100% { 
+        transform: scale(1);
+        box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+    }
+    50% { 
+        transform: scale(1.02);
+        box-shadow: 0 8px 25px rgba(239, 68, 68, 0.5);
+    }
+}
+
+/* Responsive Enhancements */
+@media (max-width: 768px) {
+    .loading-dots .dot {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .enhanced-whatsapp-btn {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+    
+    .consultation-popup {
+        max-width: calc(100vw - 32px);
+        right: 16px !important;
+    }
+    
+    .quick-payment-btn {
+        padding: 0.375rem 0.5rem;
+        font-size: 0.75rem;
+    }
+}
+
+/* Accessibility Improvements */
+@media (prefers-reduced-motion: reduce) {
+    .count-up,
+    .enhanced-whatsapp-btn,
+    .consultation-popup,
+    .special-offer-banner {
+        animation: none !important;
+    }
+    
+    .payment-animation {
+        transform: none;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .glass-card {
+        background: #000;
+        border: 2px solid #fff;
+    }
+    
+    .btn-primary {
+        border: 2px solid currentColor;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .enhanced-whatsapp-btn,
+    .consultation-popup,
+    .floating-actions {
+        display: none !important;
+    }
+    
+    #paymentResults {
+        border: 2px solid #000 !important;
+        background: #fff !important;
+        color: #000 !important;
+    }
+}

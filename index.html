@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/">
+    <title>Medical TLV - מרפאת שיניים יוקרתית</title>
+    <meta name="description" content="מרפאת שיניים יוקרתית עם טכנולוגיות מתקדמות, צוות מומחים ושירות ברמה עולמית - medicaltlv.com">
+    <meta name="keywords" content="מרפאת שיניים, השתלות שיניים, יישור שיניים, הלבנת שיניים, Medical TLV, medicaltlv.com">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Medical TLV - מרפאת שיניים יוקרתית">
+    <meta property="og:description" content="מרפאת שיניים יוקרתית עם טכנולוגיות מתקדמות, צוות מומחים ושירות ברמה עולמית">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://medicaltlv.com">
+    <meta property="og:site_name" content="Medical TLV">
+    <meta property="og:locale" content="he_IL">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Medical TLV - מרפאת שיניים יוקרתית">
+    <meta name="twitter:description" content="מרפאת שיניים יוקרתית עם טכנולוגיות מתקדמות, צוות מומחים ושירות ברמה עולמית">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://medicaltlv.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- PWA Support -->
+    <meta name="theme-color" content="#667eea">
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/pwa.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              assistant: ['Assistant', 'sans-serif'],
+            },
+            colors: {
+              primary: '#667eea',
+              secondary: '#764ba2',
+              accent: '#4facfe',
+              gold: '#ffd89b',
+            },
+          },
+        },
+      }
+    </script>
+    
+    <!-- EmailJS SDK for real email sending -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Secure Configuration (Encrypted) -->
+    <script src="js/config-secure.js"></script></script>
+    
+    <!-- Domain Validator -->
+    <script src="js/domain-validator.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/pwa.css">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "DentalClinic",
+        "name": "Medical TLV",
+        "description": "מרפאת שיניים יוקרתית",
+        "url": "https://medicaltlv.com",
+        "telephone": "055-9909070",
+        "email": "medicaltlv770@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "רחוב מנחם בגין 144",
+            "addressLocality": "תל אביב",
+            "addressCountry": "IL"
+        },
+        "openingHours": [
+            "Su-Th 08:00-19:00",
+            "Fr 08:00-14:00"
+        ],
+        "medicalSpecialty": "Dentistry",
+        "sameAs": [
+            "https://medicaltlv.com"
+        ]
+    }
+    </script>
+</head>
+<body class="font-assistant bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-blue-900 dark:to-purple-900 transition-all duration-300">
+    
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="fixed inset-0 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600 flex items-center justify-center z-50">
+        <div class="text-center text-white">
+            <div class="animate-pulse text-6xl mb-4">🦷</div>
+            <h1 class="text-4xl font-bold mb-4">Medical TLV</h1>
+            <div class="loading-dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-lg z-40 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="text-3xl">🦷</div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Medical TLV</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 transition-colors" data-translate="home">בית</a>
+                    <a href="#services" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 transition-colors" data-translate="services">שירותים</a>
+                    <a href="#team" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 transition-colors" data-translate="our-team">הצוות</a>
+                    <a href="#gallery" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 transition-colors" data-translate="gallery">גלריה</a>
+                    <a href="#contact" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 transition-colors" data-translate="contact">צור קשר</a>
+                    
+                    <!-- Language Selector -->
+                    <div class="relative">
+                        <button id="langToggle" class="flex items-center space-x-1 text-gray-700 dark:text-gray-300 hover:text-blue-600">
+                            <span id="currentLang">🇮🇱 עברית</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div id="langMenu" class="absolute top-full right-0 mt-2 bg-white dark:bg-gray-800 rounded-lg shadow-xl opacity-0 invisible transition-all duration-300">
+                            <a href="#" class="lang-option block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700" data-lang="he">🇮🇱 עברית</a>
+                            <a href="#" class="lang-option block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700" data-lang="en">🇺🇸 English</a>
+                            <a href="#" class="lang-option block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700" data-lang="ru">🇷🇺 Русский</a>
+                            <a href="#" class="lang-option block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700" data-lang="ar">🇸🇦 العربية</a>
+                        </div>
+                    </div>
+
+                    <!-- Dark Mode Toggle -->
+                    <button id="darkModeToggle" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+
+                    <!-- CTA Button -->
+                    <button class="btn-primary" onclick="openAppointmentModal()" data-translate="appointment">
+                        קביעת תור
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 dark:text-gray-300">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="md:hidden bg-white dark:bg-gray-900 rounded-b-lg shadow-lg max-h-0 overflow-hidden transition-all duration-300">
+                <div class="py-4 space-y-4">
+                    <a href="#home" class="block text-center py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600" data-translate="home">בית</a>
+                    <a href="#services" class="block text-center py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600" data-translate="services">שירותים</a>
+                    <a href="#team" class="block text-center py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600" data-translate="our-team">הצוות</a>
+                    <a href="#gallery" class="block text-center py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600" data-translate="gallery">גלריה</a>
+                    <a href="#contact" class="block text-center py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600" data-translate="contact">צור קשר</a>
+                    <button class="w-full btn-primary mt-4" onclick="openAppointmentModal()" data-translate="appointment">קביעת תור</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-purple-600/20 to-pink-600/20"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <div class="glass-card max-w-4xl mx-auto p-8 md:p-12">
+                <div class="animate-float text-8xl mb-6">🦷</div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
+                    Medical TLV
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-700 dark:text-gray-300 mb-8" data-translate="hero-subtitle">
+                    מרפאת שיניים יוקרתית עם טכנולוגיות מתקדמות
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <button class="btn-primary text-lg" onclick="openAppointmentModal()" data-translate="appointment">
+                        <i class="fas fa-calendar-plus mr-2"></i>
+                        קביעת תור
+                    </button>
+                    <button class="btn-secondary text-lg" onclick="requestQuickConsultation()" data-translate="quick-consultation">
+                        <i class="fas fa-comments mr-2"></i>
+                        ייעוץ מהיר
+                    </button>
+                    <button class="btn-secondary text-lg" onclick="sendQuickEmail()" title="שליחת מייל מהיר לקבלת מענה תוך 24 שעות">
+                        <i class="fas fa-envelope mr-2"></i>
+                        מייל מהיר
+                    </button>
+                    <button class="btn-secondary text-lg" onclick="openChatbot()" data-translate="smart-chat">
+                        <i class="fas fa-robot mr-2"></i>
+                        צ'אט חכם
+                    </button>
+                    <a href="https://wa.me/972507773443" class="btn-whatsapp text-lg" target="_blank" data-translate="whatsapp">
+                        <i class="fab fa-whatsapp mr-2"></i>
+                        וואטסאפ
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 text-6xl animate-float" style="animation-delay: 0.5s;">🦷</div>
+        <div class="absolute bottom-20 right-10 text-4xl animate-float" style="animation-delay: 1s;">✨</div>
+        <div class="absolute top-1/3 right-20 text-5xl animate-float" style="animation-delay: 1.5s;">😊</div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white/50 dark:bg-gray-800/50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent" data-translate="services">
+                    השירותים שלנו
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-400">טיפולי שיניים מתקדמים ברמה עולמית</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Cards -->
+                <div class="service-card glass-card p-6 hover:scale-105 transition-transform duration-300">
+                    <div class="text-6xl mb-4 text-center">🦷</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center" data-translate="dental-implants">השתלות שיניים</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">השתלות מתקדמות עם טכנולוגיה דיגיטלית וללא כאב</p>
+                    <button class="w-full btn-primary mt-4" onclick="requestQuickConsultation()" data-translate="schedule-consultation">
+                        קבע ייעוץ חינם
+                    </button>
+                </div>
+
+                <div class="service-card glass-card p-6 hover:scale-105 transition-transform duration-300">
+                    <div class="text-6xl mb-4 text-center">✨</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center" data-translate="teeth-whitening">הלבנת שיניים</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">הלבנה מקצועית עם תוצאות מיידיות וזוהרות</p>
+                    <button class="w-full btn-primary mt-4" onclick="requestQuickConsultation()" data-translate="schedule-consultation">
+                        קבע ייעוץ חינם
+                    </button>
+                </div>
+
+                <div class="service-card glass-card p-6 hover:scale-105 transition-transform duration-300">
+                    <div class="text-6xl mb-4 text-center">🎯</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center" data-translate="orthodontics">יישור שיניים</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">יישור שיניים עם טכנולוגיה שקופה ונוחה</p>
+                    <button class="w-full btn-primary mt-4" onclick="requestQuickConsultation()" data-translate="schedule-consultation">
+                        קבע ייעוץ חינם
+                    </button>
+                </div>
+
+                <div class="service-card glass-card p-6 hover:scale-105 transition-transform duration-300">
+                    <div class="text-6xl mb-4 text-center">👑</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center" data-translate="crowns-bridges">כתרים ועטרות</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">כתרים מתקדמים מחומרים איכותיים ועמידים</p>
+                    <button class="w-full btn-primary mt-4" onclick="requestQuickConsultation()" data-translate="schedule-consultation">
+                        קבע ייעוץ חינם
+                    </button>
+                </div>
+
+                <div class="service-card glass-card p-6 hover:scale-105 transition-transform duration-300">
+                    <div class="text-6xl mb-4 text-center">🔧</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">טיפולי שורש</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">טיפולי שורש מתקדמים ללא כאב עם טכנולוגיה חדישה</p>
+                    <button class="w-full btn-primary mt-4" onclick="requestQuickConsultation()">
+                        קבע ייעוץ חינם
+                    </button>
+                </div>
+
+                <div class="service-card glass-card p-6 hover:scale-105 transition-transform duration-300">
+                    <div class="text-6xl mb-4 text-center">🧼</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">ניקוי שיניים</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">ניקוי מקצועי ומניעת מחלות חניכיים לשמירה על בריאות הפה</p>
+                    <button class="w-full btn-primary mt-4" onclick="requestQuickConsultation()">
+                        קבע ייעוץ חינם
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent" data-translate="our-team">
+                    הצוות הרפואי המקצועי
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-400" data-translate="team-subtitle">רופאי שיניים מומחים עם ניסיון בינלאומי וטכנולוגיה מתקדמת</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-8 max-w-md mx-auto">
+                <!-- ד"ר יבגני -->
+                <div class="team-card glass-card p-6 text-center hover:scale-105 transition-transform duration-300 animate-pulse-glow">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-gradient-to-br from-blue-500 to-purple-500">
+                        <img src="https://medicalsmile.co.il/wp-content/uploads/2025/03/106.jpg" alt="ד'ר יבגני" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-blue-600">ד"ר יבגני</h3>
+                    <p class="text-purple-600 mb-2 font-semibold">מנהל רפואי ומומחה השתלות</p>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">מומחה מוביל בהשתלות שיניים וטכנולוגיות דיגיטליות מתקדמות</p>
+                    <div class="flex justify-center space-x-2">
+                        <a href="https://wa.me/972507773443?text=שלום ד'ר יבגני, אני מעוניין לקבוע תור" class="btn-whatsapp px-3 py-2 text-sm" target="_blank">
+                            <i class="fab fa-whatsapp mr-1"></i>
+                            וואטסאפ
+                        </a>
+                        <button class="btn-primary px-3 py-2 text-sm" onclick="openAppointmentModal()">
+                            <i class="fas fa-calendar mr-1"></i>
+                            קבע תור
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white/50 dark:bg-gray-800/50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                    גלריית תוצאות ותמונות מהמרפאה
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-400">ראו את התוצאות המרשימות והמרפאה המתקדמת שלנו</p>
+            </div>
+
+            <!-- Before/After Gallery -->
+            <div class="mb-16">
+                <h3 class="text-3xl font-bold text-center mb-8 text-gradient">גלריית לפני ואחרי</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- לפני ואחרי 1 -->
+                    <div class="gallery-item glass-card overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openBeforeAfterModal('before-after-1')">
+                        <div class="relative">
+                            <img src="https://www.medico.co.il/wp-content/uploads/2023/05/image-5.jpg" alt="לפני ואחרי השתלות" class="w-full h-64 object-cover">
+                            <div class="absolute top-4 left-4 bg-gradient-to-r from-red-500 to-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                                לפני ⟵ אחרי
+                            </div>
+                            <div class="absolute bottom-4 right-4 bg-black/70 text-white px-2 py-1 rounded text-xs">
+                                <i class="fas fa-eye mr-1"></i>
+                                לחץ לצפייה
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold mb-2 text-lg">השתלות שיניים מרובות</h3>
+                            <p class="text-gray-600 dark:text-gray-400">שיקום מלא של הפה עם השתלות מתקדמות</p>
+                        </div>
+                    </div>
+
+                    <!-- תמונות מהמרפאה -->
+                    <div class="gallery-item glass-card overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('clinic-1')">
+                        <div class="relative">
+                            <img src="https://medicalsmile.co.il/wp-content/uploads/2025/03/5-1.jpg" alt="ד'ר יבגני בטיפול" class="w-full h-64 object-cover">
+                            <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold animate-pulse">
+                                LIVE
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold mb-2 text-lg">ד"ר יבגני בפעולה</h3>
+                            <p class="text-gray-600 dark:text-gray-400">טיפול מתקדם עם טכנולוגיה דיגיטלית</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item glass-card overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('clinic-2')">
+                        <div class="relative">
+                            <img src="https://medicalsmile.co.il/wp-content/uploads/2025/03/1045.jpg" alt="הדמיית מחשב" class="w-full h-64 object-cover">
+                            <div class="absolute top-4 left-4 bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                                NEW
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold mb-2 text-lg">טכנולוגיה דיגיטלית</h3>
+                            <p class="text-gray-600 dark:text-gray-400">הדמיות תלת מימד וסריקה דיגיטלית</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item glass-card overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('clinic-3')">
+                        <div class="relative">
+                            <img src="https://medicalsmile.co.il/wp-content/uploads/2025/03/1093.jpg" alt="טיפול בקליניקה" class="w-full h-64 object-cover">
+                            <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                                TOP
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold mb-2 text-lg">סביבת טיפול מתקדמת</h3>
+                            <p class="text-gray-600 dark:text-gray-400">חדר טיפולים עם ציוד חדיש</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item glass-card overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('clinic-4')">
+                        <div class="relative">
+                            <img src="https://medicalsmile.co.il/wp-content/uploads/2025/03/1135.jpg" alt="טיפול נוסף" class="w-full h-64 object-cover">
+                            <div class="absolute bottom-4 right-4 bg-black/70 text-white px-2 py-1 rounded text-xs">
+                                <i class="fas fa-star mr-1"></i>
+                                5.0 דירוג
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold mb-2 text-lg">רמת שירות מעולה</h3>
+                            <p class="text-gray-600 dark:text-gray-400">טיפול אישי וחוויה נעימה</p>
+                        </div>
+                    </div>
+
+                    <!-- מחזור גלריה נוסף -->
+                    <div class="gallery-item glass-card overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openBeforeAfterModal('before-after-2')">
+                        <div class="relative">
+                            <div class="w-full h-64 bg-gradient-to-br from-blue-400 to-purple-400 flex items-center justify-center text-6xl text-white">
+                                🦷✨
+                            </div>
+                            <div class="absolute top-4 left-4 bg-gradient-to-r from-yellow-500 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                                הוליווד סמייל
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold mb-2 text-lg">שיקום אסתטי מלא</h3>
+                            <p class="text-gray-600 dark:text-gray-400">הוליווד סמייל עם ציפוי קרמי</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Section -->
+            <div class="text-center">
+                <h3 class="text-3xl font-bold mb-8 text-gradient">סרטוני המרפאה והטיפולים</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- וידאו ד"ר יבגני -->
+                    <div class="glass-card p-4 hover:scale-105 transition-transform duration-300">
+                        <div class="relative video-placeholder bg-gradient-to-br from-blue-500 to-purple-500 h-64 rounded-lg overflow-hidden cursor-pointer" onclick="openVideoModal('https://youtu.be/yCmC3HNJFEg')">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center animate-pulse-glow">
+                                    <i class="fas fa-play text-white text-2xl ml-1"></i>
+                                </div>
+                            </div>
+                            <div class="absolute top-4 left-4 bg-red-500 text-white px-2 py-1 rounded text-xs font-bold animate-pulse">
+                                LIVE
+                            </div>
+                            <div class="absolute bottom-4 left-4 bg-black/70 text-white px-2 py-1 rounded text-xs">
+                                <i class="fas fa-eye mr-1"></i>
+                                1.2K צפיות
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold mt-4">ד"ר יבגני בפעולה</h4>
+                        <p class="text-gray-600 dark:text-gray-400">צפו בד"ר יבגני מבצע טיפולים מתקדמים</p>
+                    </div>
+
+                    <!-- וידאו טיפולים מתקדמים -->
+                    <div class="glass-card p-4 hover:scale-105 transition-transform duration-300">
+                        <div class="relative video-placeholder bg-gradient-to-br from-pink-500 to-red-500 h-64 rounded-lg overflow-hidden cursor-pointer" onclick="openVideoModal('https://youtu.be/ZvB4Uco0QFs')">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center animate-pulse-glow">
+                                    <i class="fas fa-play text-white text-2xl ml-1"></i>
+                                </div>
+                            </div>
+                            <div class="absolute top-4 left-4 bg-green-500 text-white px-2 py-1 rounded text-xs font-bold">
+                                NEW
+                            </div>
+                            <div class="absolute bottom-4 left-4 bg-black/70 text-white px-2 py-1 rounded text-xs">
+                                <i class="fas fa-eye mr-1"></i>
+                                856 צפיות
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold mt-4">טיפולים מתקדמים</h4>
+                        <p class="text-gray-600 dark:text-gray-400">למדו על טכנולוגיות החדשות במרפאה</p>
+                    </div>
+
+                    <!-- וידאו סיור במרפאה -->
+                    <div class="glass-card p-4 hover:scale-105 transition-transform duration-300">
+                        <div class="relative video-placeholder bg-gradient-to-br from-purple-600 via-blue-600 to-teal-500 h-64 rounded-lg overflow-hidden cursor-pointer" onclick="openVideoModal('https://youtu.be/dQw4w9WgXcQ')">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-20 h-20 bg-white/30 rounded-full flex items-center justify-center animate-pulse-glow shadow-2xl backdrop-blur-sm">
+                                    <i class="fas fa-play text-white text-2xl ml-1 drop-shadow-lg"></i>
+                                </div>
+                            </div>
+                            <div class="absolute top-4 left-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg">
+                                <i class="fas fa-crown mr-1"></i>
+                                פרמיום
+                            </div>
+                            <div class="absolute top-4 right-4 bg-yellow-500 text-black px-2 py-1 rounded-full text-xs font-bold animate-bounce">
+                                <i class="fas fa-star mr-1"></i>
+                                חדש
+                            </div>
+                            <div class="absolute bottom-4 left-4 bg-black/80 text-white px-3 py-1 rounded-full text-xs backdrop-blur-sm">
+                                <i class="fas fa-eye mr-1"></i>
+                                3.5K צפיות
+                            </div>
+                            <div class="absolute bottom-4 right-4 bg-green-500/80 text-white px-2 py-1 rounded-full text-xs">
+                                <i class="fas fa-clock mr-1"></i>
+                                4:30
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold mt-4 bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">סיור במרפאה המתקדמת</h4>
+                        <p class="text-gray-600 dark:text-gray-400 mb-3">הכירו את המרפאה היוקרתית שלנו עם ציוד מתקדם וסביבה מכובדת</p>
+                        <div class="flex items-center justify-between text-sm text-gray-500 dark:text-gray-400">
+                            <div class="flex items-center space-x-2">
+                                <span class="flex items-center">
+                                    <i class="fas fa-award text-yellow-500 mr-1"></i>
+                                    מרפאה מוסמכת
+                                </span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <span class="flex items-center">
+                                    <i class="fas fa-thumbs-up text-blue-500 mr-1"></i>
+                                    95% דירוג
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Gallery Description -->
+            <div class="mt-16 text-center">
+                <div class="glass-card p-8 max-w-4xl mx-auto">
+                    <div class="flex items-center justify-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-video text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+                        חוויה וירטואלית יוקרתית
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-6">
+                        הסרטונים שלנו מעניקים לכם הצצה בלעדית למרפאה המתקדמת והיוקרתית שלנו. 
+                        צפו בטכנולוגיות החדישות, בצוות המקצועי ובסביבת הטיפול המכובדת והמפוארת.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-shield-alt text-green-500 mr-2"></i>
+                            <span>סביבה סטרילית ובטוחה</span>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-gem text-purple-500 mr-2"></i>
+                            <span>ציוד יוקרתי ומתקדם</span>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-heart text-red-500 mr-2"></i>
+                            <span>שירות אישי ומותאם</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                    צור קשר
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-400">נשמח לענות על כל שאלה ולעזור לכם</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div class="glass-card p-6">
+                        <h3 class="text-2xl font-bold mb-6">פרטי התקשרות</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full flex items-center justify-center text-white">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">טלפון</p>
+                                    <a href="tel:0507773443" class="text-blue-600 hover:underline">0507773443</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-blue-500 rounded-full flex items-center justify-center text-white">
+                                    <i class="fab fa-whatsapp"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">וואטסאפ</p>
+                                    <a href="https://wa.me/972507773443" class="text-green-600 hover:underline" target="_blank">שלח הודעה</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-red-500 to-pink-500 rounded-full flex items-center justify-center text-white">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">אימייל</p>
+                                    <a href="mailto:medicaltlv770@gmail.com" class="text-blue-600 hover:underline">medicaltlv770@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center text-white">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">כתובת</p>
+                                    <p class="text-gray-600 dark:text-gray-400">רחוב הרצל 123, תל אביב</p>
+                                    <button class="text-blue-600 hover:underline" onclick="openMap()">הוראות הגעה</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Opening Hours -->
+                    <div class="glass-card p-6">
+                        <h3 class="text-2xl font-bold mb-6">שעות פתיחה</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between">
+                                <span>ראשון - חמישי</span>
+                                <span class="font-semibold">08:00 - 19:00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>שישי</span>
+                                <span class="font-semibold">08:00 - 14:00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>שבת</span>
+                                <span class="font-semibold text-red-500">סגור</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="glass-card p-6">
+                    <h3 class="text-2xl font-bold mb-6">שלח הודעה</h3>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">שם מלא *</label>
+                            <input type="text" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium mb-2">טלפון *</label>
+                            <input type="tel" name="phone" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium mb-2">אימייל</label>
+                            <input type="email" name="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium mb-2">סוג טיפול מעוניין</label>
+                            <select name="treatment" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors">
+                                <option value="">בחר טיפול</option>
+                                <option value="implants">השתלות שיניים</option>
+                                <option value="whitening">הלבנת שיניים</option>
+                                <option value="orthodontics">יישור שיניים</option>
+                                <option value="crowns">כתרים ועטרות</option>
+                                <option value="root-canal">טיפולי שורש</option>
+                                <option value="cleaning">ניקוי שיניים</option>
+                                <option value="other">אחר</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium mb-2">הודעה</label>
+                            <textarea name="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors" placeholder="ספר לנו על הבעיה או השאלה שלך..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full btn-primary">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            שלח הודעה
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="text-3xl">🦷</div>
+                        <span class="text-2xl font-bold">Medical TLV</span>
+                    </div>
+                    <p class="text-gray-400">מרפאת שיניים יוקרתית עם טכנולוגיות מתקדמות ושירות ברמה עולמית</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4" data-translate="services">שירותים</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors" data-translate="dental-implants">השתלות שיניים</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors" data-translate="teeth-whitening">הלבנת שיניים</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors" data-translate="orthodontics">יישור שיניים</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors" data-translate="crowns-bridges">כתרים ועטרות</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4" data-translate="quick-links">קישורים מהירים</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors" data-translate="home">בית</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors" data-translate="services">שירותים</a></li>
+                        <li><a href="#team" class="hover:text-white transition-colors" data-translate="our-team">הצוות</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors" data-translate="contact">צור קשר</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">עקבו אחרינו</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/972507773443" class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center hover:bg-green-700 transition-colors">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Medical TLV. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Appointment Modal -->
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content glass-card max-w-4xl">
+            <div class="modal-header">
+                <h2 class="text-3xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                    🦷 קביעת תור במרפאה
+                </h2>
+                <button class="modal-close" onclick="closeModal('appointmentModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <form id="appointmentForm" class="space-y-6">
+                <!-- פרטים אישיים -->
+                <div class="bg-gradient-to-r from-blue-50 to-purple-50 dark:from-gray-800 dark:to-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-blue-700 dark:text-blue-300">
+                        <i class="fas fa-user mr-2"></i>פרטים אישיים
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">שם מלא *</label>
+                            <input type="text" name="name" required class="form-input" placeholder="שם מלא">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">טלפון *</label>
+                            <input type="tel" name="phone" required class="form-input" placeholder="05X-XXXXXXX">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">אימייל (אופציונלי)</label>
+                            <input type="email" name="email" class="form-input" placeholder="your@email.com">
+                            <small class="text-gray-500 text-xs">נשמור במערכת לתקשורת עתידית</small>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">סוג טיפול *</label>
+                            <select name="treatment" required class="form-input">
+                                <option value="">בחר טיפול</option>
+                                <option value="implants">🦷 השתלות שיניים</option>
+                                <option value="whitening">✨ הלבנת שיניים</option>
+                                <option value="orthodontics">📏 יישור שיניים</option>
+                                <option value="crowns">👑 כתרים ועטרות</option>
+                                <option value="root-canal">🔧 טיפולי שורש</option>
+                                <option value="cleaning">🧽 ניקוי שיניים</option>
+                                <option value="consultation">💬 ייעוץ ראשוני</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- בחירת תאריך ושעה -->
+                <div class="bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-purple-700 dark:text-purple-300">
+                        <i class="fas fa-calendar mr-2"></i>בחירת תאריך ושעה
+                    </h3>
+                    
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium mb-2">תאריך מועדף</label>
+                        <input type="date" name="date" class="form-input" min="" id="appointmentDate">
+                    </div>
+                    
+                    <div id="calendar" class="mb-6 bg-white dark:bg-gray-800 p-4 rounded-lg"></div>
+                    <div id="timeSlots" class="grid grid-cols-3 md:grid-cols-4 gap-2"></div>
+                </div>
+
+                <!-- הערות נוספות -->
+                <div class="bg-gradient-to-r from-pink-50 to-orange-50 dark:from-gray-800 dark:to-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-pink-700 dark:text-pink-300">
+                        <i class="fas fa-comment mr-2"></i>פרטים נוספים
+                    </h3>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">הערות ובקשות מיוחדות</label>
+                        <textarea name="notes" rows="3" class="form-input" placeholder="פרט על הבעיה, רגישויות או בקשות מיוחדות..."></textarea>
+                    </div>
+                </div>
+
+                <!-- אפשרויות שליחה וכפתורי פעולה -->
+                <div class="bg-gradient-to-r from-green-50 to-teal-50 dark:from-gray-800 dark:to-gray-700 p-6 rounded-lg">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                        <div class="flex items-center space-x-3">
+                            <input type="checkbox" id="sendEmail" name="sendEmail" class="form-checkbox" checked>
+                            <label for="sendEmail" class="text-sm font-medium flex items-center">
+                                <i class="fas fa-envelope mr-2 text-blue-500"></i>
+                                שלח גם למייל (מומלץ לתגובה מהירה)
+                            </label>
+                        </div>
+                        
+                        <div class="flex space-x-4 w-full md:w-auto">
+                            <button type="button" class="btn-secondary flex-1 md:flex-none" onclick="closeModal('appointmentModal')">
+                                <i class="fas fa-times mr-2"></i>ביטול
+                            </button>
+                            <button type="submit" class="btn-primary flex-1 md:flex-none">
+                                <i class="fab fa-whatsapp mr-2"></i>
+                                שלח בקשה
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 text-sm text-gray-600 dark:text-gray-400 text-center">
+                        <i class="fas fa-info-circle mr-1"></i>
+                        הבקשה תשלח אוטומטית לווטסאפ, אימייל ותישמר במערכת שלנו
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content glass-card max-w-4xl">
+            <div class="modal-header">
+                <h2 id="galleryModalTitle" class="text-3xl font-bold mb-4">גלריית תמונות</h2>
+                <button class="modal-close" onclick="closeModal('galleryModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="space-y-6">
+                <div id="galleryModalContent" class="text-center">
+                    <!-- תוכן דינמי -->
+                </div>
+                
+                <div class="flex justify-center space-x-4">
+                    <button class="btn-whatsapp" onclick="shareToWhatsApp()">
+                        <i class="fab fa-whatsapp mr-2"></i>
+                        שתף בוואטסאפ
+                    </button>
+                    <button class="btn-primary" onclick="openAppointmentModal()">קבע תור</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content max-w-6xl bg-black/95 backdrop-blur-lg">
+            <div class="modal-header bg-gradient-to-r from-purple-900 via-blue-900 to-indigo-900 text-white">
+                <h2 id="videoModalTitle" class="text-2xl font-bold">🎬 נגן וידאו</h2>
+                <button class="modal-close text-white hover:text-red-400 transition-colors" onclick="closeVideoModal()">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            
+            <div id="videoModalContent" class="aspect-video relative">
+                <!-- תוכן וידאו דינמי -->
+                <div class="flex items-center justify-center h-full bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900 text-white rounded-lg">
+                    <div class="text-center">
+                        <div class="w-24 h-24 bg-white/10 rounded-full flex items-center justify-center mb-6 mx-auto animate-pulse">
+                            <i class="fas fa-play-circle text-6xl text-purple-300"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 text-purple-200">מכין וידאו...</h3>
+                        <p class="text-purple-300">אנא המתן רגע</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- בקרות נגן -->
+            <div class="p-4 bg-gradient-to-r from-gray-900 to-black text-white">
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center space-x-4">
+                        <button onclick="shareToWhatsApp()" class="btn-secondary text-sm">
+                            <i class="fab fa-whatsapp mr-2"></i>שתף
+                        </button>
+                        <button onclick="openAppointmentModal()" class="btn-primary text-sm">
+                            <i class="fas fa-calendar mr-2"></i>קבע תור
+                        </button>
+                    </div>
+                    <div class="text-sm text-gray-400">
+                        Medical TLV - מרפאת שיניים יוקרתית
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Panel Modal -->
+    <div id="adminPanel" class="admin-panel">
+        <div class="admin-content">
+            <div class="modal-header">
+                <h2 class="text-3xl font-bold mb-4 text-red-600">פאנל ניהול Medical TLV</h2>
+                <button class="modal-close" onclick="closeAdminPanel()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div id="adminTabs" class="mb-6">
+                <div class="flex space-x-4 border-b">
+                    <button class="admin-tab active" data-tab="general">כללי</button>
+                    <button class="admin-tab" data-tab="content">תוכן</button>
+                    <button class="admin-tab" data-tab="team">צוות</button>
+                    <button class="admin-tab" data-tab="gallery">גלריה</button>
+                    <button class="admin-tab" data-tab="settings">הגדרות</button>
+                </div>
+            </div>
+
+            <div id="adminContent">
+                <!-- תוכן דינמי לפי טאב -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot -->
+    <div id="chatbot" class="fixed bottom-6 right-6 z-50">
+        <button id="chatToggle" class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full shadow-lg flex items-center justify-center text-white text-2xl hover:scale-110 transition-transform duration-300 animate-pulse">
+            <i class="fas fa-robot"></i>
+        </button>
+
+        <div id="chatWindow" class="absolute bottom-20 right-0 w-80 h-96 bg-white dark:bg-gray-800 rounded-lg shadow-2xl opacity-0 invisible transition-all duration-300 overflow-hidden">
+            <div class="bg-gradient-to-r from-blue-500 to-purple-500 p-4 text-white">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-2">
+                        <div class="text-2xl">🤖</div>
+                        <div>
+                            <h3 class="font-bold">עוזר Medical TLV</h3>
+                            <p class="text-sm opacity-90">זמין 24/7</p>
+                        </div>
+                    </div>
+                    <button onclick="closeChatbot()" class="text-white/80 hover:text-white">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="chatMessages" class="h-60 overflow-y-auto p-4 space-y-3">
+                <div class="bot-message">
+                    <div class="bg-gray-100 dark:bg-gray-700 p-3 rounded-lg max-w-xs">
+                        <p>שלום! 👋 אני עוזר Medical TLV הדיגיטלי. איך אוכל לעזור לך היום?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-4 border-t border-gray-200 dark:border-gray-700">
+                <div class="flex space-x-2">
+                    <input type="text" id="chatInput" placeholder="כתוב הודעה..." class="flex-1 px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 focus:ring-2 focus:ring-blue-500">
+                    <button onclick="sendMessage()" class="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="mt-3 flex flex-wrap gap-2">
+                    <button class="quick-action" onclick="sendQuickMessage('כאב שיניים')">😬 כאב שיניים</button>
+                    <button class="quick-action" onclick="sendQuickMessage('קביעת תור')">📅 קביעת תור</button>
+                    <button class="quick-action" onclick="sendQuickMessage('מחירים')">💰 מחירים</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 left-6 z-40 space-y-4">
+        <a href="https://wa.me/972507773443" class="w-14 h-14 bg-green-500 rounded-full shadow-lg flex items-center justify-center text-white text-xl hover:scale-110 transition-transform duration-300" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button onclick="scrollToTop()" class="w-14 h-14 bg-blue-500 rounded-full shadow-lg flex items-center justify-center text-white text-xl hover:scale-110 transition-transform duration-300">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Admin Panel Button (Hidden by default) -->
+    <button id="adminPanelBtn" class="fixed top-20 left-4 z-40 px-4 py-2 bg-red-500 text-white rounded-lg shadow-lg hover:bg-red-600 transition-colors hidden" onclick="openAdminPanel()">
+        <i class="fas fa-cog mr-2"></i>
+        פאנל ניהול
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/debug.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/pwa.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/calendar.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Additional debugging for appointment form -->
+    <script>
+        // Simple form validation helper
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('📋 Medical TLV form helpers loaded');
+            
+            // Set minimum date to today
+            const today = new Date().toISOString().split('T')[0];
+            const dateInput = document.getElementById('appointmentDate');
+            if (dateInput) {
+                dateInput.setAttribute('min', today);
+                console.log('📅 Minimum date set to:', today);
+            }
+        });
+    </script>
+
+    <!-- Service Worker for PWA -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => console.log('SW registered'))
+                    .catch(error => console.log('SW registration failed'));
+            });
+        }
+    </script>
+</body>
+</html>
